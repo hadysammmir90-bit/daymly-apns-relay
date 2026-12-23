@@ -1,0 +1,6 @@
+{
+  "name": "daymly-apns-relay",
+  "private": true,
+  "engines": { "node": "20.x" },
+  "dependencies": { "node-forge": "1.3.1" }
+}
