@@ -40,8 +40,9 @@ function send(session, topic, token) {
       ":method": "POST",
       ":path": `/3/device/${token}`,
       "apns-topic": topic,
-      "apns-push-type": "background",
-      "apns-priority": "5",
+      // Wallet pass updates: empty payload, immediate priority. A "background" push type would force priority 5,
+      // which lets iOS hold the update for minutes to save battery.
+      "apns-priority": "10",
       "content-type": "application/json",
     });
     let status = 0, body = "";
